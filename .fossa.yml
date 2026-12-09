@@ -16,6 +16,7 @@ vendoredDependencies:
   licenseScanPathFilters:
     exclude:
       - "**/test/**"
+      - "**/__test__/**"
       - "**/node_modules/**"
       - "**/dist/**"
       - "**/out/**"
